@@ -1,0 +1,50 @@
+  <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choco Timer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="window">
+    <div class="titlebar">
+      <span>choco timer</span>
+      <div class="win-btns">
+        <div class="win-btn"></div>
+        <div class="win-btn"></div>
+      </div>
+    </div>
+
+    <div class="body">
+      <div class="choco-grid" id="chocoGrid"></div>
+
+      <div class="display-box">
+        <div class="display-text" id="display">05:00</div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-px btn-start-px" id="startBtn" onclick="toggleTimer()">start</button>
+        <button class="btn-px" onclick="pauseTimer()">pause</button>
+        <button class="btn-px" onclick="resetTimer()">reset</button>
+      </div>
+
+      <div class="sel-wrap">
+        <button class="btn-select" onclick="toggleMenu()">select timer</button>
+        <div class="select-menu" id="selMenu">
+          <div class="select-opt" onclick="setTime(60)">1 min</div>
+          <div class="select-opt" onclick="setTime(300)">5 min</div>
+          <div class="select-opt" onclick="setTime(600)">10 min</div>
+          <div class="select-opt" onclick="setTime(1500)">25 min</div>
+        </div>
+      </div>
+
+      <div class="done-px" id="doneMsg"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

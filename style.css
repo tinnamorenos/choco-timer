@@ -1,0 +1,211 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #E8D5C0;
+}
+
+.window {
+  width: 320px;
+  background: #F5E6D3;
+  border: 3px solid #8B4513;
+}
+
+.titlebar {
+  background: #C0522A;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 3px solid #8B4513;
+}
+
+.titlebar span {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  color: #F5E6D3;
+  letter-spacing: 1px;
+}
+
+.win-btns {
+  display: flex;
+  gap: 4px;
+}
+
+.win-btn {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #8B4513;
+  background: #F5E6D3;
+}
+
+.body {
+  padding: 20px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.choco-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 5px;
+  background: #6B3410;
+  border: 3px solid #6B3410;
+  padding: 5px;
+  width: 200px;
+}
+
+.piece {
+  background: #A0522D;
+  height: 44px;
+  position: relative;
+  border-bottom: 3px solid #7A3B1E;
+  border-right: 3px solid #7A3B1E;
+  transition: background 0.4s, border-color 0.4s;
+}
+
+.piece::before {
+  content: '';
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  right: 8px;
+  height: 4px;
+  background: #C47A45;
+}
+
+.piece.eaten {
+  background: #3D1A05;
+  border-bottom-color: #2A1002;
+  border-right-color: #2A1002;
+}
+
+.piece.eaten::before {
+  display: none;
+}
+
+.cursor-piece {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  width: 10px;
+  height: 10px;
+  background: #D4879A;
+}
+
+.display-box {
+  width: 100%;
+  border: 3px solid #8B4513;
+  background: #F9EDD9;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.display-text {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 22px;
+  color: #5C2F0A;
+  letter-spacing: 4px;
+}
+
+.controls {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+}
+
+.btn-px {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  border: 3px solid #8B4513;
+  padding: 8px 0;
+  cursor: pointer;
+  letter-spacing: 1px;
+  flex: 1;
+  text-align: center;
+  background: #F5E6D3;
+  color: #5C2F0A;
+}
+
+.btn-px:active {
+  transform: scale(0.95);
+}
+
+.btn-start-px {
+  background: #C0522A;
+  color: #F5E6D3;
+  border-color: #8B4513;
+}
+
+.btn-select {
+  width: 100%;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  border: 3px solid #8B4513;
+  padding: 9px 0;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-align: center;
+  background: #F5E6D3;
+  color: #5C2F0A;
+}
+
+.sel-wrap {
+  width: 100%;
+  position: relative;
+}
+
+.select-menu {
+  display: none;
+  position: absolute;
+  bottom: calc(100% + 3px);
+  left: 0;
+  width: 100%;
+  border: 3px solid #8B4513;
+  background: #F5E6D3;
+  z-index: 10;
+}
+
+.select-menu.open {
+  display: block;
+}
+
+.select-opt {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: #5C2F0A;
+  padding: 8px 10px;
+  cursor: pointer;
+  border-bottom: 2px solid #C4956A;
+  text-align: left;
+}
+
+.select-opt:last-child {
+  border-bottom: none;
+}
+
+.select-opt:hover {
+  background: #C0522A;
+  color: #F5E6D3;
+}
+
+.done-px {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 7px;
+  color: #C0522A;
+  min-height: 14px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+    
+    
